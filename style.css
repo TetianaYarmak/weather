@@ -44,6 +44,10 @@ ul {
   font-size: 0;
   border: 2px solid white;
   box-sizing: border-box;
+
+  i {
+    font-size: 42px;
+  }
 }
 
 li {
@@ -56,7 +60,7 @@ li {
   box-sizing: border-box;
   height: 147px;
   align-content: center;
-  transition: 0.4s;
+  transition: all .5s ease-in;
 }
 
 .half {
